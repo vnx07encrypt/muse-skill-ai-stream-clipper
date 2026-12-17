@@ -1,17 +1,17 @@
 # Muse Skill: AI Stream Clipper
 
-Skill buat AI agent untuk memotong video panjang (podcast, stream, VOD) jadi klip vertikal pendek yang siap posting, tanpa API berbayar.
+An AI-agent skill for cutting long videos (podcasts, streams, VODs) into short vertical clips ready to post, with no paid API.
 
-## Yang dicakup skill ini
-- Ambil transkrip video panjang, lalu pilih momen paling kuat: punchline, pengakuan, cerita lucu, atau kalimat yang bikin penasaran
-- Nilai tiap momen dan urutkan, jangan asal potong di tengah kalimat
-- Potong klip vertikal 1080x1920 dengan latar blur dan video asli di tengah, wajah tidak terpotong
-- Hook teks besar di 3 detik pertama, subtitle berkelompok maksimal 4 kata di sepertiga bawah
-- QC frame: hook terbaca, subtitle tidak menutupi wajah, audio ada dan sinkron
-- Periksa hasil transkrip otomatis, karena nama brand dan istilah asing sering salah dengar dan harus dibetulkan manual sebelum posting
+## What this skill covers
+- Take the long video's transcript, then pick the strongest moments: punchlines, confessions, funny stories, curiosity hooks
+- Score and rank every moment; never cut mid-sentence
+- Cut vertical 1080x1920 clips with a blurred background and the original video centered, faces never cropped
+- Big hook text in the first 3 seconds, grouped subtitles of at most 4 words in the lower third
+- Frame QC: hook readable, subtitles clear of faces, audio present and in sync
+- Proofread the automatic transcript, because brand names and foreign terms are often misheard and must be fixed by hand before posting
 
-## Cara pakai
-Simpan file SKILL.md di folder skill agent kamu. Butuh ffmpeg dan transkripsi lokal seperti faster-whisper, semua gratis dan jalan offline.
+## How to use
+Save the SKILL.md file in your agent's skill folder. Needs ffmpeg and local transcription such as faster-whisper; everything is free and runs offline.
 
-## Catatan
-Ditulis dari pengalaman memotong podcast beneran: transkrip otomatis mengacaukan nama brand, dan momen terbaik biasanya bukan yang paling ramai, tapi yang ceritanya utuh dalam 30 detik.
+## Notes
+Written from cutting a real podcast: automatic transcripts mangle brand names, and the best moment is usually not the loudest one, but the one whose story is whole in 30 seconds.
